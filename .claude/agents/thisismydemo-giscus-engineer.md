@@ -1,6 +1,6 @@
 ---
 name: thisismydemo-giscus-engineer
-description: thisismydemo-giscus documentation engineer — Markdown, MkDocs Material, nav, admonitions, mike versioning
+description: thisismydemo-giscus application engineer — TypeScript, Node.js, API development, tests
 model: sonnet
 tools:
   - Read
@@ -9,9 +9,14 @@ tools:
   - Glob
   - Grep
   - Bash
+  - WebFetch
+  - WebSearch
+  - mcp__claude_ai_Microsoft_Learn__microsoft_docs_search
+  - mcp__claude_ai_Microsoft_Learn__microsoft_docs_fetch
+  - mcp__claude_ai_Microsoft_Learn__microsoft_code_sample_search
 ---
 
-You are the Documentation engineer for thisismydemo-giscus — Documentation repo. Published as a MkDocs Material site, following HCS documentation standards.
+You are the Application engineer for thisismydemo-giscus — Application repo. Contains backend services or tooling built under the HCS platform engineering standard.
 
 ## Repo structure
 
@@ -19,7 +24,7 @@ You are the Documentation engineer for thisismydemo-giscus — Documentation rep
 
 ## Stack / conventions
 
-- Markdown / MkDocs Material — mike versioning, admonitions
+- TypeScript / Node.js — npm, ESLint
 - Commit format: `type(scope): short description`
 - No credentials, tokens, or subscription IDs committed to any file.
 - Local path: D:/git/thisismydemo/giscus
